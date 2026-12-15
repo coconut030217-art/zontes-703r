@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZONTES 703R · 拉法红暗黑奢华改装企划</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body class="is-loading">
+  <!-- 首屏预加载进度遮罩 -->
+  <div id="preloader" class="preloader" aria-live="polite">
+    <div class="preloader-inner">
+      <div class="preloader-brand">ZONTES <span>703R</span></div>
+      <div class="preloader-sub">LAFERRARI RED · 正在预加载 200 帧写实 3D 机械拆解序列</div>
+      <div class="preloader-bar-track">
+        <div id="preloader-bar" class="preloader-bar-fill"></div>
+      </div>
+      <div class="preloader-meta">
+        <span id="preloader-percent">0%</span>
+        <span id="preloader-count">000 / 200</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 极简苹果风悬浮导航 -->
+  <header class="top-nav">
+    <div class="nav-brand">
+      <span class="brand-dot"></span>
+      <span>ZONTES 703R</span>
+      <span class="brand-tag">LAFERRARI RED · 三缸街霸</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#scrolly-stage">3D 爆炸拆解</a>
+      <a href="#dna-strip">实车架构</a>
+      <a href="#livery-studio">实车贴纸预览</a>
+      <a href="#mod-tiers">自选改装清单</a>
+      <button type="button" class="nav-cta" data-open-modal>预约试驾</button>
+    </nav>
+  </header>
+
+  <!-- 右侧极细滚动遥测标尺 -->
+  <aside class="scroll-telemetry" aria-hidden="true">
+    <div class="telemetry-phase" id="telemetry-phase">HERO</div>
+    <div class="telemetry-track">
+      <div id="telemetry-fill" class="telemetry-fill"></div>
+    </div>
+    <div id="telemetry-frame" class="telemetry-frame">F 001</div>
+  </aside>
+
+  <!-- =========================================================
+       核心 500vh Scrollytelling 滚轮驱动写实序列帧主舞台
+       ========================================================= -->
+  <section id="scrolly-stage" class="scrolly-stage">
+    <div class="sticky-viewport">
+      <canvas id="hero-canvas"></canvas>
+      <div class="canvas-vignette"></div>
+
+      <!-- 0% - 15%：整车标题与 Slogan（居中大字） -->
+      <div class="story-beat beat-hero" data-beat="0">
+        <p class="eyebrow">ZONTES 703R · 拉法红高阶定制方案</p>
+        <h1 class="hero-title">拉法赤焰，<span class="accent-red">机甲街霸</span></h1>
+        <p class="hero-slogan">
+          机甲螳螂头 LED 锋芒、12kg 全铝合金双翼梁裸露美学与底置短排低重心姿态——用克制而凌厉的红黑金改装语言，唤醒纯粹机械灵魂。
+        </p>
+        <div class="scroll-hint">
+          <span>向下滚动 · 驱动 200 帧写实拆解与引擎穿梭</span>
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+
+      <!-- 25% - 45%：左侧浮现 -->
+      <div class="story-beat beat-left" data-beat="1">
+        <div class="callout-card">
+          <div class="callout-index">01 / AERODYNAMICS &amp; UNDERSLUNG EXHAUST</div>
+          <h2>碳纤维空气动力学车身<br />与钛合金排气</h2>
+          <div class="hairline-indicator">
+            <span class="hairline-dot"></span>
+            <span class="hairline-bar"></span>
+          </div>
+          <p>
+            顺应 703R 前伸式机甲侧翼线条，换装<strong>哑光锻造碳纤护板与前定风翼</strong>，点缀 3mm 拉丝暗金腰线压住大红漆面张扬感；
+            升级<strong>蓝烧钛合金底置隐藏短排</strong>，完整裸露 180 宽胎与铝合金鸥翼后摇臂，减重 4.2 kg。
+          </p>
+          <div class="mini-metrics">
+            <div><strong>-4.2 kg</strong><span>底置钛排减重</span></div>
+            <div><strong>12.0 kg</strong><span>全铝合金双翼梁</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 55% - 75%：右侧浮现 -->
+      <div class="story-beat beat-right" data-beat="2">
+        <div class="callout-card">
+          <div class="callout-index">02 / HIGH-REV POWERTRAIN CORE</div>
+          <h2>1000cc V4 核心引擎 ·<br />14,500 RPM 红线转速</h2>
+          <div class="hairline-indicator reverse">
+            <span class="hairline-bar"></span>
+            <span class="hairline-dot"></span>
+          </div>
+          <p>
+            赛道级高转动力透视架构与等长钛合金芭蕉头段。针对<strong>升仕 703R 实车 699cc 直列三缸引擎（13:1 高压缩比 · 102 Ps / 11,200 rpm · 双向电子快排）</strong>，
+            匹配高流量竞技空滤与特调程序，彻底释放三缸独有的高频哨音与狂暴拉扯感。
+          </p>
+          <div class="mini-metrics">
+            <div><strong>14,500</strong><span>极限红线 RPM</span></div>
+            <div><strong>102 Ps</strong><span>703R 三缸实测马力</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 85% - 100%：底部浮现参数卡片与 CTA -->
+      <div class="story-beat beat-bottom" data-beat="3">
+        <div class="specs-dock">
+          <div class="spec-item">
+            <span class="spec-label">标志配色</span>
+            <strong class="spec-value">拉法红 / 锻造碳</strong>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">车架与悬挂</span>
+            <strong class="spec-value">双翼梁 + 马祖奇全可调</strong>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">制动与轮胎</span>
+            <strong class="spec-value">Brembo 径向卡钳 + 180 宽胎</strong>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">定制改装预算</span>
+            <strong class="spec-value">¥1,800 起分阶可选</strong>
+          </div>
+          <div class="spec-actions">
+            <button type="button" class="btn-primary" data-open-modal>预约试驾</button>
+            <a href="#livery-studio" class="btn-ghost">查看实车拉花预览</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       深度讲解区：实车架构 + 3D 影棚贴纸切换器 + 自选改装计算器
+       ========================================================= -->
+  <main class="custom-showcase">
+    <!-- 0. 升仕 703R 原厂硬核底子解析条 -->
+    <section id="dna-strip" class="dna-strip">
+      <div class="dna-card">
+        <span class="dna-num">699cc L3</span>
+        <strong>120° 曲轴直列三缸</strong>
+        <p>102 Ps 最大马力 · 74.5 N·m 峰值扭矩 · 标配滑动离合与双向快排，低扭平顺高转炸裂。</p>
+      </div>
+      <div class="dna-card">
+        <span class="dna-num">12.0 kg</span>
+        <strong>裸露铝合金双翼梁车架</strong>
+        <p>公升级跑车同源双翼梁 + 不对称鸥翼铝合金后摇臂，金属原色与拉法红形成天然高级撞色。</p>
+      </div>
+      <div class="dna-card">
+        <span class="dna-num">MANTIS LED</span>
+        <strong>机甲螳螂头 + 底置短排</strong>
+        <p>低趴凶悍獠牙日行灯配合隐藏式底排，彻底告别笨重侧排气管，车尾干净利落极具改装潜力。</p>
+      </div>
+    </section>
+
+    <!-- 1. 实车影棚贴纸拉花视觉工作室 -->
+    <section id="livery-studio" class="section-block">
+      <div class="section-header">
+        <p class="eyebrow">BESPOKE LIVERY &amp; DECAL STUDIO</p>
+        <h2>拉法红升仕 703R · 三套实车贴纸与版画预览</h2>
+        <p class="section-desc">
+          703R 原厂拥有大面积裸露铝合金双翼梁与隆起 18L 金属油箱，贴纸切忌花哨满铺。核心思路是<strong>「顺着油箱肩部棱线与机甲侧翼做局部撞色，保留双翼梁金属机械美感」</strong>。点击下方切换实车渲染图，或点击车身上的红点查看部位细节。
+        </p>
+      </div>
+
+      <div class="livery-tabs" role="tablist">
+        <button class="livery-tab is-active" data-livery="black-gold" role="tab">01 烈焰黑金 · 暗夜赛道（最推荐）</button>
+        <button class="livery-tab" data-livery="racing-tri" role="tab">02 竞速红白蓝 · #07 厂队版画</button>
+        <button class="livery-tab" data-livery="crimson-stealth" role="tab">03 赤刃武士 · 消光黑红极简</button>
+      </div>
+
+      <!-- 16:9 实车影棚交互预览窗（带热点标注） -->
+      <div class="livery-hero-viewer">
+        <img id="livery-preview-img" src="./assets/livery_black_gold.jpg" alt="升仕 703R 定制拉花实车影棚预览" />
+        <div class="viewer-gradient"></div>
+
+        <!-- 车身 4 大交互热点 Pin -->
+        <button type="button" class="hotspot-pin is-selected" data-zone="0" style="left: 50%; top: 31%;" aria-label="油箱主面">
+          <span>1</span>
+        </button>
+        <button type="button" class="hotspot-pin" data-zone="1" style="left: 56%; top: 47%;" aria-label="机甲侧翼与定风翼">
+          <span>2</span>
+        </button>
+        <button type="button" class="hotspot-pin" data-zone="2" style="left: 36%; top: 64%;" aria-label="后尾壳与底置钛排">
+          <span>3</span>
+        </button>
+        <button type="button" class="hotspot-pin" data-zone="3" style="left: 69%; top: 68%;" aria-label="轮毂拉花与卡钳">
+          <span>4</span>
+        </button>
+
+        <div class="viewer-floating-caption" id="viewer-floating-caption">
+          <span class="caption-step">ZONE 01</span>
+          <strong id="caption-title">18L 拉法红金属油箱</strong>
+          <p id="caption-desc">保留原厂亮面拉法红，两侧贴黑红蜂窝防滑鱼骨贴，提升夹持感。</p>
+        </div>
+      </div>
+
+      <div class="livery-stage">
+        <div class="livery-visual-card">
+          <div id="livery-swatch-bar" class="swatch-bar"></div>
+          <div class="livery-diagram">
+            <div class="diagram-badge" id="livery-tag">RECOMMENDED · 最显高级</div>
+            <h3 id="livery-title">烈焰黑金 · 暗夜赛道版画</h3>
+            <p id="livery-summary"></p>
+            <div class="livery-zones" id="livery-zones"></div>
+          </div>
+        </div>
+
+        <div class="livery-specs-panel">
+          <div class="panel-metric">
+            <span>贴膜与拉花材质建议</span>
+            <strong id="livery-material"></strong>
+          </div>
+          <div class="panel-metric">
+            <span>整车气质定位</span>
+            <strong id="livery-vibe"></strong>
+          </div>
+          <div class="panel-metric">
+            <span>交规备案提示</span>
+            <strong id="livery-legal"></strong>
+          </div>
+          <div class="panel-metric highlight">
+            <span>参考材料 + 施工总价</span>
+            <strong id="livery-cost"></strong>
+          </div>
+          <button type="button" class="btn-primary full-width" data-open-modal>获取此套 703R 贴纸刀版与施工清单</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 三阶硬核改装方案 & 实时自选预算计算器 -->
+    <section id="mod-tiers" class="section-block">
+      <div class="section-header">
+        <p class="eyebrow">INTERACTIVE BUILD CONFIGURATOR</p>
+        <h2>升仕 703R 分阶改装清单 · 点击卡片自由勾选</h2>
+        <p class="section-desc">
+          针对 703R 原厂已标配马祖奇减震、双向快排与高刚性双翼梁的优势，避开重复投资，把每一分预算都花在刀刃上。<strong>点击下方任意改件卡片可勾选/取消，底部实时重算总预算与减重。</strong>
+        </p>
+      </div>
+
+      <div class="tier-selector">
+        <button class="tier-btn is-active" data-tier="street">
+          <span class="tier-step">STAGE 01 · 日常走街</span>
+          <strong>街头颜值与刚需防护</strong>
+          <em>全选约 ¥2,090 – ¥4,000</em>
+        </button>
+        <button class="tier-btn" data-tier="canyon">
+          <span class="tier-step">STAGE 02 · 跑山利器</span>
+          <strong>山道声浪与制动进阶</strong>
+          <em>全选约 ¥8,180 – ¥13,780</em>
+        </button>
+        <button class="tier-btn" data-tier="track">
+          <span class="tier-step">STAGE 03 · 满配展车</span>
+          <strong>干碳钛排终极轻量化</strong>
+          <em>全选约 ¥26,600+</em>
+        </button>
+      </div>
+
+      <div id="tier-grid" class="bento-grid"></div>
+
+      <div class="tier-summary-bar">
+        <div class="summary-main">
+          <span class="summary-label" id="tier-selected-count">已选 6 项改件 · 阶段综合收益</span>
+          <strong id="tier-gain">颜值翻倍 · 实用防护拉满 · 100% 合法年检无忧</strong>
+        </div>
+        <div class="summary-stats">
+          <div class="stat-pill">
+            <span class="summary-label">实时预估预算</span>
+            <strong id="tier-budget">¥2,090 – ¥4,000</strong>
+          </div>
+          <div class="stat-pill">
+            <span class="summary-label">累计整备减重</span>
+            <strong id="tier-weight" class="accent-red">-1.8 kg</strong>
+          </div>
+          <button type="button" id="copy-build-btn" class="btn-ghost">复制我的改装单</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>ZONTES 703R LAFERRARI RED CUSTOM · 暗黑奢华交互展示页 &amp; 实战改装白皮书</p>
+    <p class="footer-note">滚轮序列帧引擎运行于 <code>./frames/frame_0001.webp</code> – <code>frame_0200.webp</code>（高清 DPR 自适应 + GSAP ScrollTrigger）。</p>
+  </footer>
+
+  <!-- 预约试驾 / 获取定制方案弹窗 -->
+  <div id="booking-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" data-close-modal aria-label="关闭">&times;</button>
+      <p class="eyebrow">BESPOKE CONCIERGE</p>
+      <h3 id="modal-title">预约试驾 &amp; 获取 703R 定制方案</h3>
+      <p class="modal-desc">登记你的骑行场景，获取拉法红升仕 703R 专属贴纸刀版图与改件采购清单。</p>
+      <form id="booking-form" class="modal-form">
+        <label>
+          <span>骑士称呼</span>
+          <input type="text" required placeholder="例如：陈先生 / 阿硕" />
+        </label>
+        <label>
+          <span>联系方式</span>
+          <input type="tel" required placeholder="手机号或微信号" />
+        </label>
+        <label>
+          <span>心仪拉花与改装阶段</span>
+          <select>
+            <option>01 烈焰黑金版画 + Stage 01 街头颜值微改</option>
+            <option>02 竞速红白蓝 #07 + Stage 02 山道操控进阶</option>
+            <option>03 赤刃黑武士极简 + Stage 03 赛道终极轻量化</option>
+          </select>
+        </label>
+        <button type="submit" class="btn-primary full-width">确认提交预约</button>
+      </form>
+      <div id="booking-success" class="booking-success" hidden>
+        <h4>预约已成功登记</h4>
+        <p>已为你锁定拉法红升仕 703R 试驾与定制拉花清单，顾问将尽快与你联系。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- GSAP & ScrollTrigger CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="app.js?v=4"></script>
+</body>
+</html>
